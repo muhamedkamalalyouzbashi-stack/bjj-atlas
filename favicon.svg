@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- small-size version of tools/icon.svg: flat colours, no glow -->
+  <rect width="128" height="128" rx="28" fill="#0e1726"/>
+  <g transform="rotate(-42 64 64)" fill="#5fb4ff"><rect x="18" y="52" width="92" height="24" rx="12"/><circle cx="18" cy="64" r="15"/><circle cx="110" cy="64" r="15"/></g>
+  <g transform="rotate(42 64 64)" fill="#f2b544"><rect x="18" y="52" width="92" height="24" rx="12"/><circle cx="18" cy="64" r="15"/><circle cx="110" cy="64" r="15"/></g>
+  <circle cx="64" cy="64" r="18" fill="#ff3355"/>
+</svg>
