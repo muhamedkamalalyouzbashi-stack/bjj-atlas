@@ -16,9 +16,13 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <script type="module" crossorigin src="./assets/index-CUPtJmVm.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-D86Xeu2L.js">
-  <link rel="modulepreload" crossorigin href="./assets/fundamentalsUi-b9PYjUGm.js">
+<!-- What the page needs in any case, fetched side by side instead of one after the other. -->
+<link rel="preload" href="graph.json" as="fetch" crossorigin>
+<link rel="preload" href="models/fighter.pack.glb" as="fetch" crossorigin>
+<link rel="preload" href="models/koepfe.pack.glb" as="fetch" crossorigin>
+  <script type="module" crossorigin src="./assets/index-DcbkX5e0.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-BAJumNYc.js">
+  <link rel="modulepreload" crossorigin href="./assets/fundamentalsUi-BEr6zU22.js">
   <link rel="stylesheet" crossorigin href="./assets/fundamentalsUi-BGHoa38R.css">
   <link rel="stylesheet" crossorigin href="./assets/index-CtzFjgiI.css">
 </head>
