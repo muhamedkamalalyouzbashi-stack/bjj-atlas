@@ -6,18 +6,27 @@
 <title>Rechtliches · BJJ Atlas</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
-:root { color-scheme: light dark; --bg: #dce3e6; --ink: #17202c; --link: #0b5cad; }
-@media (prefers-color-scheme: dark) { :root { --bg: #18222b; --ink: #eef3f5; --link: #8ec5ff; } }
+@font-face { font-family: "Source Sans 3"; font-weight: 400 700; font-display: swap; src: url("schrift/source-sans-3-latin.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; font-display: swap; src: url("schrift/barlow-condensed-700-latin.woff2") format("woff2"); }
+:root { color-scheme: light; --bg: #dbe3e6; --ink: #14202a; --line: #8b9ca6; }
+:root[data-theme="dark"] { color-scheme: dark; --bg: #1a242c; --ink: #edf2f4; --line: #5d6f7b; }
+* { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.55 "Source Sans 3", system-ui, sans-serif; }
-main { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
-nav { display: flex; gap: .5rem; } nav a, .zurueck { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
-section + section { margin-block-start: 3rem; padding-block-start: 1rem; border-block-start: 1px solid; }
-a { color: var(--link); text-underline-offset: .2em; } h2 { margin-block: 2rem .25rem; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .5rem; padding: .75rem max(5vw, 1rem); }
+header a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding: 0 .5rem; font-weight: 600; text-decoration: none; } @media (max-width: 480px) { header { gap: 0; } header a { padding: 0 .3rem; font-size: .9375rem; } .marke { font-size: 1.35rem; } }
+header a:hover { text-decoration: underline 2px; }
+.marke { gap: .6rem; margin-inline-end: auto; padding: 0; font: 700 1.6rem/1 "Barlow Condensed", system-ui, sans-serif; } .marke img { border-radius: 5px; }
+main { max-width: 44rem; margin: 0 auto; padding: 1.5rem max(5vw, 1rem) 4rem; }
+h1, h2 { font-family: "Barlow Condensed", system-ui, sans-serif; line-height: 1.05; } h1 { font-size: 3.2rem; margin: 0; } h2 { font-size: 1.7rem; margin-block: 2.2rem .4rem; }
+section + section { margin-block-start: 3.5rem; padding-block-start: 2.5rem; border-block-start: 1px solid var(--line); }
+a { color: inherit; text-underline-offset: .2em; } .zurueck { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 </style>
+<script>try { const s = JSON.parse(localStorage.getItem("bjj3d.settings.v2") || "{}").theme; document.documentElement.dataset.theme = s || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch { /* light */ }</script>
 </head>
 <body>
+<header><a class="marke" href="index.html?landing=1" dir="ltr"><img src="favicon.svg" alt="" width="32" height="32">BJJ Atlas</a><a href="#de">Deutsch</a><a href="#en" lang="en">English</a><a href="#ar" lang="ar">العربية</a></header>
 <main>
-<nav><a href="#de">Deutsch</a><a href="#en" lang="en">English</a><a href="#ar" lang="ar">العربية</a></nav>
 <section lang="de" dir="ltr" id="de"><h1>Rechtliches</h1><h2>Impressum</h2><p>Kamal Alyouzbashi<br>Wien, Österreich<br>Kontakt: <a href="https://github.com/muhamedkamalalyouzbashi-stack/bjj-atlas/issues" dir="ltr">GitHub</a><br>Private, nicht kommerzielle Lernseite über Brazilian Jiu-Jitsu.</p><h2>Datenschutz</h2><p>Diese Seite hat kein Konto, keine Werbung, keine Cookies und keine Besuchsmessung.</p><p>Dein Lernfortschritt und deine Einstellungen werden nur in deinem Browser gespeichert (localStorage). Sie werden nicht übertragen. Du löschst sie, indem du die Websitedaten in deinem Browser löschst.</p><p>Beim Aufruf sieht der Anbieter, der die Seite ausliefert (GitHub Pages, GitHub Inc., USA), technisch bedingt deine IP-Adresse und die Zeit des Abrufs. Rechtsgrundlage ist das berechtigte Interesse am sicheren Betrieb der Seite (Art. 6 Abs. 1 lit. f DSGVO).</p><p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch und kannst dich bei der österreichischen Datenschutzbehörde beschweren. Nutze dafür den Kontakt oben.</p><h2>Quellen und Lizenzen</h2><p>Grundlage ist bjj3d von Matheus Mota (MIT). Bewegungsdaten: GrappleMap (gemeinfrei). Körper: MakeHuman (CC0). Alle Lizenztexte: <a href="lizenzen.txt">lizenzen.txt</a></p><p><a class="zurueck" href="neu.html">Zum Kurs</a></p></section>
 <section lang="en" dir="ltr" id="en"><h1>Legal</h1><h2>Legal notice</h2><p>Kamal Alyouzbashi<br>Vienna, Austria<br>Contact: <a href="https://github.com/muhamedkamalalyouzbashi-stack/bjj-atlas/issues" dir="ltr">GitHub</a><br>A private, non-commercial site for learning Brazilian Jiu-Jitsu.</p><h2>Privacy</h2><p>This site has no accounts, no ads, no cookies and no visitor tracking.</p><p>Your progress and settings are stored only in your browser (localStorage). They are never sent anywhere. Clear the site data in your browser to delete them.</p><p>When you open the site, the provider that serves it (GitHub Pages, GitHub Inc., USA) technically sees your IP address and the time of the request. The legal basis is the legitimate interest in running the site securely (Art. 6(1)(f) GDPR).</p><p>You have the right to access, correction, deletion, restriction and objection, and you may complain to the Austrian data protection authority. Use the contact above.</p><h2>Sources and licenses</h2><p>Based on bjj3d by Matheus Mota (MIT). Movement data: GrappleMap (public domain). Bodies: MakeHuman (CC0). All license texts: <a href="lizenzen.txt">lizenzen.txt</a></p><p><a class="zurueck" href="neu.html">Go to the course</a></p></section>
 <section lang="ar" dir="rtl" id="ar"><h1>معلومات قانونية</h1><h2>بيانات الناشر</h2><p>Kamal Alyouzbashi<br>فيينا، النمسا<br>للتواصل: <a href="https://github.com/muhamedkamalalyouzbashi-stack/bjj-atlas/issues" dir="ltr">GitHub</a><br>موقع خاص غير تجاري لتعلّم الجيو جيتسو البرازيلي.</p><h2>الخصوصية</h2><p>لا يحتوي هذا الموقع على حسابات أو إعلانات أو ملفات تعريف ارتباط، ولا يتتبّع الزوار.</p><p>يُحفظ تقدّمك وإعداداتك في متصفحك فقط (localStorage) ولا يُرسل إلى أي جهة. يمكنك حذفها بمسح بيانات الموقع من المتصفح.</p><p>عند فتح الموقع يرى مزوّد الاستضافة (GitHub Pages, GitHub Inc., USA) لأسباب تقنية عنوان IP الخاص بك ووقت الطلب. الأساس القانوني هو المصلحة المشروعة في تشغيل الموقع بأمان (المادة 6 (1) (و) من اللائحة العامة لحماية البيانات).</p><p>لك الحق في الاطلاع والتصحيح والحذف والتقييد والاعتراض، ويمكنك تقديم شكوى إلى هيئة حماية البيانات النمساوية. استخدم رابط التواصل أعلاه.</p><h2>المصادر والتراخيص</h2><p>يعتمد الموقع على bjj3d من Matheus Mota (رخصة MIT). بيانات الحركة: GrappleMap (ملكية عامة). الأجسام: MakeHuman (CC0). جميع نصوص التراخيص: <a href="lizenzen.txt">lizenzen.txt</a></p><p><a class="zurueck" href="neu.html">إلى الدورة</a></p></section>
